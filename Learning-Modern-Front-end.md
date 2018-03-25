@@ -7,9 +7,25 @@
 - https://github.com/vuejs-kr/vuejs-kr.github.io/issues/28
   - vue.js 개발에 적합한 디렉토리 구조 논의 (github issue)
 
+- webpack getting started
+  - https://blog.envylabs.com/getting-started-with-webpack-2-ed2b86c68783
+
+- https://www.gitbook.com/book/idirver/survivejs-webpack-and-react/details
+
+- browserlist good idea 
+  - https://css-tricks.com/browserlist-good-idea/
+
+- CSS Modules
+  - part1: https://css-tricks.com/css-modules-part-1-need/
+  - part2: https://css-tricks.com/css-modules-part-2-getting-started/
+  - part3: https://css-tricks.com/css-modules-part-3-react/
+
 - nvm(node version manager)
   - https://github.com/creationix/nvm#installation
   - http://blog.jeonghwan.net/2016/08/10/nvm.html
+
+- Combine wepback and gulp4
+  - https://css-tricks.com/combine-webpack-gulp-4/
 
 - yarn 
   - https://yarnpkg.com/en/docs/install
