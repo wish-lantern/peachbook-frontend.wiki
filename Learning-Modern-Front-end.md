@@ -9,6 +9,7 @@
 
 - nvm(node version manager)
   - https://github.com/creationix/nvm#installation
+  - http://blog.jeonghwan.net/2016/08/10/nvm.html
 
 - yarn 
   - https://yarnpkg.com/en/docs/install
